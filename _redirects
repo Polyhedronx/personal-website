@@ -1,0 +1,18 @@
+# Cloudflare Pages 重定向规则
+# 处理 Next.js 路由 - 所有路由都指向 index.html
+/*    /index.html   200
+
+# 404 页面处理
+/404    /404.html   200
+
+# 搜索页面重定向
+/search    /search/index.html   200
+
+# 博客页面重定向
+/blog    /blog/index.html   200
+
+# Q&A页面重定向
+/qa    /qa/index.html   200
+
+# 博客文章重定向
+/blog/*    /blog/:splat/index.html   200

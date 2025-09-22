@@ -1,0 +1,4 @@
+# Cloudflare Pages 配置
+# 这个文件用于 Cloudflare Pages 部署
+# 构建命令: pnpm build
+# 输出目录: out
