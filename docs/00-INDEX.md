@@ -44,6 +44,11 @@
 - **内容**: 清除缓存功能说明
 - **描述**: 缓存管理功能的实现和使用说明
 
+### 09. [github-setup-guide.md](./09-github-setup-guide.md)
+- **创建时间**: 2025-09-22 15:50:00
+- **内容**: GitHub 提交指南
+- **描述**: 详细的 GitHub 仓库设置和代码提交指南
+
 ## 🏷️ 文档分类
 
 ### 项目文档
@@ -54,6 +59,9 @@
 - 03-search-features.md
 - 06-hover-features.md
 - 08-cache-clear-features.md
+
+### 开发文档
+- 09-github-setup-guide.md
 
 ### 部署文档
 - 04-deployment-guide.md
